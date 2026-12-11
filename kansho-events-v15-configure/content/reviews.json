@@ -7,6 +7,12 @@
       "image": "/assets/avis-celine.png",
       "rating": 0,
       "event": ""
+    },
+    {
+      "rating": 5,
+      "author": "Ilona",
+      "comment": "C'est le troisième escape game que je fais auprès de Kansho Events, et ce sont tous de vraies pépites ! Entre l'ambiance au top, le jeu des acteurs et les mystères à résoudre, tout est parfait pour passer une excellente soirée frissonnante! Le décor est incroyable! \nJe recommande à 100% !",
+      "event": "Les Mystères de Passy"
     }
   ]
 }
