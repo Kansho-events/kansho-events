@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+ <linearGradient id="stone" x2=".2" y2="1"><stop stop-color="#594136"/><stop offset="1" stop-color="#24201d"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#68412a"/><stop offset=".24" stop-color="#3f281d"/><stop offset=".75" stop-color="#21150f"/><stop offset="1" stop-color="#503321"/></linearGradient>
+ <radialGradient id="lamp"><stop stop-color="#ffc375" stop-opacity=".87"/><stop offset=".25" stop-color="#c6782d" stop-opacity=".44"/><stop offset="1" stop-color="#a55720" stop-opacity="0"/></radialGradient>
+ <radialGradient id="shade"><stop offset=".25" stop-color="#110d0b" stop-opacity="0"/><stop offset="1" stop-color="#0a0706" stop-opacity=".82"/></radialGradient>
+ <pattern id="masonry" width="240" height="146" patternUnits="userSpaceOnUse"><rect width="240" height="146" fill="#211a16"/><g fill="url(#stone)" stroke="#241a15" stroke-width="3"><rect x="3" y="3" width="112" height="68" rx="8"/><rect x="119" y="3" width="118" height="68" rx="9"/><rect x="-57" y="75" width="112" height="68" rx="7"/><rect x="59" y="75" width="118" height="68" rx="9"/><rect x="181" y="75" width="116" height="68" rx="8"/></g><path d="M10 10h94M126 10h99M68 83h96" stroke="#93745b" stroke-opacity=".16" stroke-width="3"/></pattern>
+ <pattern id="plank" width="110" height="180" patternUnits="userSpaceOnUse"><rect width="110" height="180" fill="url(#wood)"/><path d="M2 0v180M108 0v180" stroke="#170e0a" stroke-width="5"/><g stroke="#a5774c" stroke-opacity=".13" fill="none"><path d="M16 0q-9 60 0 100t-3 80M35 0q12 40 0 90t8 90M76 0q-16 80 0 120t-5 60M91 0v180"/><ellipse cx="55" cy="80" rx="8" ry="26"/></g></pattern>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <g id="sconce"><path d="M-24 0Q-16 40 0 35T24 0" fill="#1a100b" stroke="#8f653c" stroke-width="4"/><path d="M0 35v30m-10 0h20" stroke="#1c130e" stroke-width="7"/><path d="M-6 2v-32h12V2" fill="#d5b68b"/><path d="M0-29Q-17-40 1-65Q17-40 0-29" fill="#ffb650"/><path d="M0-30Q-6-40 1-52Q8-40 0-30" fill="#fff0c1"/></g>
+</defs>
+<rect width="1600" height="1000" fill="url(#masonry)"/>
+<!-- Timber framing, ceiling and wooden wainscot -->
+<path d="M0 0H1600V125L800 220 0 125Z" fill="url(#plank)" stroke="#1a100a" stroke-width="12"/>
+<g fill="url(#wood)" stroke="#21140d" stroke-width="8"><path d="M0 0H175L690 220 610 232Z"/><path d="M1425 0H1600L990 232 910 220Z"/><path d="M460 0h115l200 217-64 4Z"/><path d="M1025 0h115L889 221l-64-4Z"/><path d="M0 128L800 205 1600 128V175L800 245 0 175Z"/><rect x="110" y="145" width="74" height="755" rx="4"/><rect x="1416" y="145" width="74" height="755" rx="4"/><path d="M140 183l270 208 38-42L182 142Z"/><path d="M1460 183l-270 208-38-42 266-207Z"/></g>
+<rect y="720" width="1600" height="280" fill="url(#plank)"/><rect y="710" width="1600" height="26" fill="url(#wood)" stroke="#1c130d" stroke-width="6"/>
+<!-- Stone arch in the distance -->
+<path d="M600 711V390a200 200 0 0 1 400 0v321" fill="#191412" stroke="#756052" stroke-opacity=".32" stroke-width="26"/><path d="M628 711V390a172 172 0 0 1 344 0v321" fill="#261a14" stroke="#18110c" stroke-width="7"/><path d="M800 221V711" stroke="#5d3925" stroke-opacity=".28" stroke-width="9"/>
+<ellipse cx="285" cy="405" rx="320" ry="330" fill="url(#lamp)"/><ellipse cx="1315" cy="405" rx="320" ry="330" fill="url(#lamp)"/>
+<use href="#sconce" transform="translate(285 420)"/><use href="#sconce" transform="translate(1315 420)"/>
+<rect width="1600" height="1000" filter="url(#grain)" opacity=".055" style="mix-blend-mode:soft-light"/><rect width="1600" height="1000" fill="url(#shade)"/>
+</svg>

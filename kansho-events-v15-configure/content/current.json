@@ -1,0 +1,31 @@
+{
+  "heading": "Un escape game dans les sous-sols du château",
+  "description": "Osez pénétrer dans les souterrains du château de Passy. Au cœur d'un décor authentique et d'une atmosphère angoissante, résolvez des énigmes, percez les secrets des lieux et vivez une aventure immersive entre amis ou en famille.",
+  "hook": "Saurez-vous garder votre sang-froid face à l'inconnu ?",
+  "location": "À Passy, dans l’Yonne (89), près de Sens. Une sortie insolite sur réservation uniquement.",
+  "details": [
+    {
+      "text": "Escape game éphémère"
+    },
+    {
+      "text": "Château de Passy – Yonne (89)"
+    },
+    {
+      "text": "Faible éclairage, ambiance angoissante"
+    },
+    {
+      "text": "Déconseillé aux moins de 12 ans"
+    },
+    {
+      "text": "De 2 à 7 joueurs"
+    },
+    {
+      "text": "Durée : 70 à 110 minutes"
+    }
+  ],
+  "short": "Osez franchir le seuil des sous-sols du château de Passy, près de Sens. Une aventure immersive entre énigmes, exploration et frissons, à vivre entre amis ou en famille.",
+  "title": "Les Mystères de Passy",
+  "tag": "Escape game éphémère",
+  "price": "31 €",
+  "image": "/assets/mysteres-de-passy.webp"
+}

@@ -1,0 +1,26 @@
+KANSHO EVENTS — VERSION 15 · ADMINISTRATION DE CONTENU
+
+APERÇU IMMÉDIAT
+Décompresser l’archive. Ouvrir site/index.html avec Safari ou Chrome.
+Le site/ contient les pages générées, prêtes à consulter. Le dossier public/ contient les ressources sources, templates/ les modèles HTML et content/ les textes modifiables. Ne pas modifier site/ à la main : il est reconstruit à chaque publication.
+
+ACTIVER LA GESTION EN LIGNE (UNE SEULE FOIS)
+1. Créer un compte GitHub (https://github.com/) et un dépôt PRIVÉ nommé kansho-events, avec branche main.
+2. Le fichier public/admin/config.yml est déjà configuré pour Kansho-events/kansho-events (branche main). Aucun changement de code nécessaire si le dépôt porte bien ce nom. Ne pas inscrire de mot de passe ni de clé secrète dans ce fichier.
+3. Déposer les fichiers du projet à la RACINE du dépôt (build.py, netlify.toml, public/, templates/, content/ et .gitignore). Le dossier site/ est généré : inutile de l'envoyer. Garder une copie de l'archive.
+4. Netlify : créer/importer un projet depuis GitHub, sélectionner le dépôt privé et autoriser Netlify à y accéder. Si le site existe déjà, lier ce dépôt au projet existant dans les paramètres de déploiement pour garder son adresse. Les réglages sont dans netlify.toml : branche main, commande python3 build.py, dossier publié site. Lancer le déploiement. Un simple glisser-déposer Netlify Drop ne suffit pas pour l'administration automatique.
+5. GitHub : https://github.com/settings/developers → OAuth Apps → New OAuth App. Nom : Kansho Events Administration ; Homepage URL : https://kansho-events.netlify.app ; Authorization callback URL : https://api.netlify.com/auth/done. Générer le Client Secret.
+6. Netlify : Project configuration > Security > OAuth > Authentication providers > Install provider > GitHub. Coller Client ID et Client Secret puis enregistrer. Le secret reste dans Netlify, jamais dans le dépôt, ni dans le code public, ni dans une conversation. Activer la double authentification GitHub et limiter les droits d'écriture du dépôt aux personnes autorisées.
+7. Ouvrir https://kansho-events.netlify.app/admin/ et se connecter avec GitHub. Decap CMS utilise les droits du dépôt : seules les personnes ayant le droit d'écriture peuvent publier. L'interface de connexion peut être visible publiquement, mais elle ne confère pas d'accès au contenu modifiable sans autorisation. Tester une modification sans conséquence (une ponctuation), publier, vérifier le déploiement Netlify et le résultat public. En cas d'échec consulter le journal de build.
+
+UTILISATION QUOTIDIENNE
+Dans /admin/ > Gestion du site, choisir une fiche : Accueil, En ce moment, Événements passés, Avis à publier, Qui sommes-nous, Contact, Coordonnées ou Référencement. Modifier les champs puis publier. Netlify reconstruit les six pages depuis les fichiers JSON ; pas de mise à jour par ZIP nécessaire.
+Les événements et avis peuvent être ajoutés ou retirés dans les listes. Pour ajouter un avis reçu par e-mail, vérifier le consentement, choisir le pseudonyme autorisé, la note et copier le texte (ou la capture autorisée). Note 0 = aucune note affichée. Les avis non validés restent dans votre boîte mail et ne sont pas dans le dépôt. FormSubmit reste le service de collecte : activation et test requis après mise en ligne. Les réservations et paiements restent chez Weezevent.
+Pour mettre à jour le tarif, changer le champ de la rubrique En ce moment. Le tarif affiché n'affecte pas les montants Weezevent ; les modifier séparément. Si nécessaire mettre aussi à jour la description SEO correspondante. Les nouvelles images doivent être importées via le champ image du CMS (limiter la taille, idéalement WebP/JPG). Ne pas mettre d'informations privées dans les contenus publiés.
+
+SEO
+Le site garde de vraies pages HTML, des titres SEO indépendants, des liens HTML et les images optimisées de la v14. L’adresse https://kansho-events.netlify.app est déjà configurée pour le sitemap, robots.txt et les URL canoniques. Lors de l’achat d’un domaine, modifier Coordonnées > Adresse publique. Vérifier les URL dans Search Console après publication. Aucun classement Google n'est garanti.
+
+LIMITES ET VÉRIFICATIONS
+Le CMS et l'authentification réelle nécessitent votre compte et votre configuration GitHub/Netlify ; aucun secret de connexion n'est inclus. Decap est open source, Netlify et GitHub ont leurs propres quotas et conditions. Aucun paiement Stripe ni calendrier intégré. Le formulaire doit être activé et testé. Vérifier aussi les mentions légales et les informations de confidentialité avant publication.
+Documentation : https://decapcms.org/docs/github-backend/ ; https://docs.netlify.com/manage/security/secure-access-to-sites/oauth-provider-tokens/ ; https://decapcms.org/docs/working-with-a-local-git-repository/

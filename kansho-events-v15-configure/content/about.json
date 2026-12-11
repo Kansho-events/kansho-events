@@ -1,0 +1,20 @@
+{
+  "lead": "Bien plus qu’un jeu, une histoire à vivre.",
+  "intro": "Kansho Events imagine et organise des expériences immersives où chaque participant devient acteur de l’aventure. Notre ambition est de vous faire voyager dans des univers mystérieux, de vous surprendre et de vous faire vivre des moments inoubliables.",
+  "second": "Entre exploration, énigmes, enquête et frissons, nous imaginons des aventures qui invitent à sortir du quotidien, à partager des émotions et à relever des défis ensemble.",
+  "ending": "Que vous soyez entre amis, en famille ou à la recherche d’un événement original, une nouvelle aventure vous attend.",
+  "activities": [
+    {
+      "title": "Escape games",
+      "description": "Des aventures immersives dans des décors singuliers, où observation, réflexion et esprit d’équipe sont essentiels."
+    },
+    {
+      "title": "Chasses au trésor",
+      "description": "Des parcours mêlant découverte, histoires, mystères et énigmes à résoudre."
+    },
+    {
+      "title": "Murder parties",
+      "description": "Des enquêtes grandeur nature où les personnages, les secrets et les indices donnent vie à l’histoire."
+    }
+  ]
+}

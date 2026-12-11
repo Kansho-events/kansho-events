@@ -1,0 +1,20 @@
+{
+  "intro": "Retrouvez les expériences immersives et les rendez-vous annoncés par Kansho Events au fil des saisons.",
+  "note": "Archives des annonces et affiches disponibles. Les dates correspondent aux rendez-vous annoncés.",
+  "items": [
+    {
+      "title": "Spécial Halloween",
+      "date": "31 octobre 2026 · Édition spéciale",
+      "description": "Des sessions uniques annoncées pour Halloween, avec une ambiance horrifique et des défis sensoriels. Une expérience réservée aux participants de 16 ans et plus.",
+      "image": "/assets/halloween.webp",
+      "link": ""
+    },
+    {
+      "title": "Les Disparus de Passy",
+      "date": "À partir du 9 avril 2026 · Château de Passy",
+      "description": "Une exploration immersive inspirée de l'urbex : un mystérieux pavillon abandonné, des indices à découvrir et une histoire inquiétante à reconstituer.",
+      "image": "",
+      "link": "https://my.weezevent.com/les-disparus-de-passy-1"
+    }
+  ]
+}
