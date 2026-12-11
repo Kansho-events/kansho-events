@@ -4,9 +4,10 @@ backend:
   branch: main
   base_url: https://api.netlify.com
 locale: fr
-media_folder: public/assets/uploads
+media_folder: kansho-events-v15-configure/public/assets/uploads
 public_folder: /assets/uploads
-display_url: /
+site_url: https://kansho-events.fr
+display_url: https://kansho-events.fr
 logo_url: /assets/logo.webp
 collections:
 - name: site
@@ -17,7 +18,7 @@ collections:
   files:
   - label: Référencement Google
     name: seo
-    file: content/seo.json
+    file: kansho-events-v15-configure/content/seo.json
     fields:
     - label: avis — titre
       name: avis_title
@@ -57,7 +58,7 @@ collections:
       widget: text
   - label: Coordonnées, logo et réservation
     name: settings
-    file: content/settings.json
+    file: kansho-events-v15-configure/content/settings.json
     fields:
     - label: Lien de réservation Weezevent
       name: booking
@@ -89,7 +90,7 @@ collections:
       required: false
   - label: Avis à publier
     name: reviews
-    file: content/reviews.json
+    file: kansho-events-v15-configure/content/reviews.json
     fields:
     - label: Introduction
       name: intro
@@ -123,7 +124,7 @@ collections:
       summary: '{{fields.author}}'
   - label: Événements passés
     name: events
-    file: content/events.json
+    file: kansho-events-v15-configure/content/events.json
     fields:
     - label: Introduction
       name: intro
@@ -156,7 +157,7 @@ collections:
       summary: '{{fields.title}}'
   - label: En ce moment / Escape game
     name: current
-    file: content/current.json
+    file: kansho-events-v15-configure/content/current.json
     fields:
     - label: Titre de présentation
       name: heading
@@ -194,7 +195,7 @@ collections:
       widget: image
   - label: Accueil
     name: home
-    file: content/home.json
+    file: kansho-events-v15-configure/content/home.json
     fields:
     - label: Petite accroche
       name: eyebrow
@@ -213,14 +214,14 @@ collections:
       widget: string
   - label: Contact
     name: contact
-    file: content/contact.json
+    file: kansho-events-v15-configure/content/contact.json
     fields:
     - label: Introduction
       name: intro
       widget: text
   - label: Qui sommes-nous ?
     name: about
-    file: content/about.json
+    file: kansho-events-v15-configure/content/about.json
     fields:
     - label: Phrase d’accroche
       name: lead
