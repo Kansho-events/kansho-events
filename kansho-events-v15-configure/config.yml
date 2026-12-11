@@ -1,0 +1,247 @@
+backend:
+  name: github
+  repo: Kansho-events/kansho-events
+  branch: main
+  base_url: https://api.netlify.com
+locale: fr
+media_folder: kansho-events-v15-configure/public/assets/uploads
+public_folder: /assets/uploads
+site_url: https://kansho-events.fr
+display_url: https://kansho-events.fr
+logo_url: /assets/logo.webp
+collections:
+- name: site
+  label: Gestion du site
+  format: json
+  editor:
+    preview: false
+  files:
+  - label: Référencement Google
+    name: seo
+    file: kansho-events-v15-configure/content/seo.json
+    fields:
+    - label: avis — titre
+      name: avis_title
+      widget: string
+    - label: avis — description
+      name: avis_description
+      widget: text
+    - label: evenements — titre
+      name: evenements_title
+      widget: string
+    - label: evenements — description
+      name: evenements_description
+      widget: text
+    - label: escape-game-passy — titre
+      name: escape-game-passy_title
+      widget: string
+    - label: escape-game-passy — description
+      name: escape-game-passy_description
+      widget: text
+    - label: index — titre
+      name: index_title
+      widget: string
+    - label: index — description
+      name: index_description
+      widget: text
+    - label: contact — titre
+      name: contact_title
+      widget: string
+    - label: contact — description
+      name: contact_description
+      widget: text
+    - label: qui-sommes-nous — titre
+      name: qui-sommes-nous_title
+      widget: string
+    - label: qui-sommes-nous — description
+      name: qui-sommes-nous_description
+      widget: text
+  - label: Coordonnées, logo et réservation
+    name: settings
+    file: kansho-events-v15-configure/content/settings.json
+    fields:
+    - label: Lien de réservation Weezevent
+      name: booking
+      widget: string
+    - label: Lien des avis Facebook
+      name: facebook_reviews
+      widget: string
+    - label: Adresse e-mail (contact et avis)
+      name: email
+      widget: string
+    - label: Lien Instagram
+      name: instagram
+      widget: string
+    - label: Lien Facebook
+      name: facebook
+      widget: string
+    - label: Logo
+      name: logo
+      widget: image
+    - label: Téléphone international (+33…)
+      name: phone
+      widget: string
+    - label: Téléphone affiché
+      name: phone_label
+      widget: string
+    - label: Adresse publique (https://… sans slash final)
+      name: site_url
+      widget: string
+      required: false
+  - label: Avis à publier
+    name: reviews
+    file: kansho-events-v15-configure/content/reviews.json
+    fields:
+    - label: Introduction
+      name: intro
+      widget: text
+    - label: Éléments publiés
+      name: items
+      widget: list
+      fields:
+      - label: Prénom ou pseudonyme / source
+        name: author
+        widget: string
+      - label: Avis approuvé
+        name: comment
+        widget: text
+      - label: Note (0 si aucune note fournie)
+        name: rating
+        widget: number
+        value_type: int
+        min: 0
+        max: 5
+        default: 0
+      - label: Affiche ou photo
+        name: image
+        widget: image
+        required: false
+      - label: Événement (facultatif)
+        name: event
+        widget: string
+        required: false
+      required: false
+      summary: '{{fields.author}}'
+  - label: Événements passés
+    name: events
+    file: kansho-events-v15-configure/content/events.json
+    fields:
+    - label: Introduction
+      name: intro
+      widget: text
+    - label: Note sous les archives
+      name: note
+      widget: text
+    - label: Éléments publiés
+      name: items
+      widget: list
+      fields:
+      - label: Nom
+        name: title
+        widget: string
+      - label: Date affichée
+        name: date
+        widget: string
+      - label: Description
+        name: description
+        widget: text
+      - label: Affiche ou photo
+        name: image
+        widget: image
+        required: false
+      - label: Lien externe (facultatif)
+        name: link
+        widget: string
+        required: false
+      required: false
+      summary: '{{fields.title}}'
+  - label: En ce moment / Escape game
+    name: current
+    file: kansho-events-v15-configure/content/current.json
+    fields:
+    - label: Titre de présentation
+      name: heading
+      widget: string
+    - label: Description
+      name: description
+      widget: text
+    - label: Accroche finale
+      name: hook
+      widget: string
+    - label: Informations géographiques
+      name: location
+      widget: text
+    - label: Informations pratiques
+      name: details
+      widget: list
+      fields:
+      - label: Information
+        name: text
+        widget: string
+    - label: Présentation courte (accueil)
+      name: short
+      widget: text
+    - label: Nom
+      name: title
+      widget: string
+    - label: Type d’événement
+      name: tag
+      widget: string
+    - label: Tarif affiché (ex. 31 €)
+      name: price
+      widget: string
+    - label: Affiche ou photo
+      name: image
+      widget: image
+  - label: Accueil
+    name: home
+    file: kansho-events-v15-configure/content/home.json
+    fields:
+    - label: Petite accroche
+      name: eyebrow
+      widget: string
+    - label: Sous-titre
+      name: subtitle
+      widget: string
+    - label: Introduction
+      name: intro
+      widget: text
+    - label: Présentation locale
+      name: local_intro
+      widget: text
+    - label: Titre de la rubrique
+      name: current_heading
+      widget: string
+  - label: Contact
+    name: contact
+    file: kansho-events-v15-configure/content/contact.json
+    fields:
+    - label: Introduction
+      name: intro
+      widget: text
+  - label: Qui sommes-nous ?
+    name: about
+    file: kansho-events-v15-configure/content/about.json
+    fields:
+    - label: Phrase d’accroche
+      name: lead
+      widget: string
+    - label: Introduction
+      name: intro
+      widget: text
+    - label: Second paragraphe
+      name: second
+      widget: text
+    - label: Conclusion
+      name: ending
+      widget: text
+    - label: Types d’activités
+      name: activities
+      widget: list
+      fields:
+      - label: Nom
+        name: title
+        widget: string
+      - label: Description
+        name: description
+        widget: text
